@@ -2644,5 +2644,11 @@
         "url": "https://ideahunter.today",
         "purpose": "Find demand-backed app and micro-SaaS ideas using public signals, buyer pain, and market evidence",
         "category": "Research"
+    },
+    {
+        "name": "Health Vietnam",
+        "url": "https://github.com/healthvietnam/healthvietnam.com",
+        "purpose": "Free WHO Asia-Pacific clinical calculators (16 core, 41 web tools), 5 SKILL.md clinical/nutrition skills, zero-auth Remote MCP (https://healthvietnam.com/mcp), and 15-language CC BY 4.0 health directory",
+        "category": "Research"
     }
 ]
