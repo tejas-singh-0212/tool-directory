@@ -1008,12 +1008,6 @@
         "category": "AI Writing"
     },
     {
-        "name": "Boomy AI",
-        "url": "https://boomy.com/song/12907363-We-robot-whoopie-by-BoomyAi",
-        "purpose": "AI Music generator",
-        "category": "Audio & Music"
-    },
-    {
         "name": "Playlist AI",
         "url": "https://www.playlistai.app/",
         "purpose": "AI Playlist maker",
@@ -1095,12 +1089,6 @@
         "name": "Gog Galaxy",
         "url": "https://www.gog.com/galaxy",
         "purpose": "Discover and download DRM-free PC games",
-        "category": "Games"
-    },
-    {
-        "name": "fitgirl-repacks",
-        "url": "https://fitgirl-repacks.site/popular-repacks/",
-        "purpose": "Game archive discovery resource",
         "category": "Games"
     },
     {
@@ -1356,12 +1344,6 @@
         "category": "3D & CAD"
     },
     {
-        "name": "Replit Ghost Writer",
-        "url": "https://replit.com/site/ghostwriter",
-        "purpose": "AI-assisted coding productivity tool",
-        "category": "AI Coding"
-    },
-    {
         "name": "Art-Board Studio",
         "url": "https://artboard.studio/",
         "purpose": "Online design and mockup tool",
@@ -1491,12 +1473,6 @@
         "name": "Image Upscaling",
         "url": "https://image-upscaling.net/",
         "purpose": "Upscale and enhance low-resolution images",
-        "category": "Image Editing"
-    },
-    {
-        "name": "Hugging Face",
-        "url": "https://huggingface.co/spaces/lllyasviel/iclight-v2-vary",
-        "purpose": "Relight images using the IC-Light AI model",
         "category": "Image Editing"
     },
     {
@@ -1728,12 +1704,6 @@
         "category": "Image Generation"
     },
     {
-        "name": "Key Gen Ninja",
-        "url": "https://keygenninja.com/",
-        "purpose": "Software key lookup and reference resource",
-        "category": "Utilities"
-    },
-    {
         "name": "Quick Ref",
         "url": "https://quickref.me/",
         "purpose": "Quick references and cheatsheets for coding",
@@ -1797,12 +1767,6 @@
         "name": "FreeUp",
         "url": "https://www.freeup.app/",
         "purpose": "Buy and sell pre-owned fashion and clothing",
-        "category": "Marketplaces"
-    },
-    {
-        "name": "Etsy",
-        "url": "https://www.etsy.com/in-en/market/itashi",
-        "purpose": "Buy and sell vintage and handmade clothing and goods",
         "category": "Marketplaces"
     },
     {
@@ -2202,12 +2166,6 @@
         "category": "Games"
     },
     {
-        "name": "Medical certificates generator",
-        "url": "https://medicalcertificategenerator.com/",
-        "purpose": "Create sample medical certificate templates for demos",
-        "category": "Utilities"
-    },
-    {
         "name": "ProjectX",
         "url": "https://projectx.cloud/",
         "purpose": "Cloud-based OS (supports even heavy tasks)",
@@ -2496,12 +2454,6 @@
         "category": "Image Generation"
     },
     {
-        "name": "Hunyuan Video",
-        "url": "https://www.hunyuanvideo.org/",
-        "purpose": "Free online AI video generation tool from Tencent with 13B parameter model - text/image to video with cinematic quality",
-        "category": "Video"
-    },
-    {
         "name": "SeaVerse",
         "url": "https://seaverse.ai/",
         "purpose": "Platform for playable AI experiences - create games, chat apps, and interactive apps from prompts, publish and share instantly",
@@ -2590,18 +2542,6 @@
         "url": "https://haveibeenpwned.com/",
         "purpose": "Check if your email or phone appears in data breaches",
         "category": "Cybersecurity"
-    },
-    {
-        "name": "MovieBox TUI",
-        "url": "https://github.com/mesamirh/MovieBox-TUI",
-        "purpose": "Browse and stream movies from the terminal",
-        "category": "Utilities"
-    },
-    {
-        "name": "MiroFish",
-        "url": "https://github.com/666ghj/MiroFish",
-        "purpose": "Collaborate on whiteboards with real-time editing, sticky notes, and diagrams",
-        "category": "Design"
     },
     {
         "name": "Together Chat",
