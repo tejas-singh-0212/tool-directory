@@ -2584,5 +2584,59 @@
         "url": "https://ideahunter.today",
         "purpose": "Find demand-backed app and micro-SaaS ideas using public signals, buyer pain, and market evidence",
         "category": "Research"
+    },
+    {
+        "name": "Well-Structured Queries",
+        "url": "https://well-structured-queries.vercel.app/app-db/1",
+        "purpose": "Learn SQL visually with animated database tables, query results, and live app views",
+        "category": "Learning"
+    },
+    {
+        "name": "Designed to Scale",
+        "url": "https://designed-to-scale.vercel.app/",
+        "purpose": "Learn system design through animated diagrams, scaling patterns, and interactive exercises",
+        "category": "Learning"
+    },
+    {
+        "name": "GitMastery",
+        "url": "https://gitmastery.me/",
+        "purpose": "Learn Git through gamified browser challenges, a terminal sandbox, and a live commit graph",
+        "category": "Learning"
+    },
+    {
+        "name": "Well-Kept Secrets",
+        "url": "https://well-kept-secrets.vercel.app/",
+        "purpose": "Learn cryptography visually, from encryption and HTTPS to Bitcoin and post-quantum security",
+        "category": "Cybersecurity"
+    },
+    {
+        "name": "OS Visualized",
+        "url": "https://os-visualized.vercel.app/#/what-is-an-os/1",
+        "purpose": "Learn operating system concepts through interactive diagrams of processes, scheduling, memory, and I/O",
+        "category": "Learning"
+    },
+    {
+        "name": "Byte-Sized Algorithms",
+        "url": "https://byte-sized-algorithms.vercel.app/",
+        "purpose": "Learn data structures and algorithms in Algo Lab with step-by-step diagrams, pseudocode, and live traces",
+        "category": "Learning"
+    },
+    {
+        "name": "LabEx",
+        "url": "https://labex.io/learn",
+        "purpose": "Practice Linux, DevOps, cybersecurity, and cloud skills in guided browser-based labs",
+        "category": "Learning"
+    },
+    {
+        "name": "ZType",
+        "url": "https://ztype.com/",
+        "purpose": "Practice typing speed and accuracy in a space shooter by typing words to destroy enemy ships",
+        "category": "Games"
+    },
+    {
+        "name": "SimuVeda System Design Lab",
+        "url": "https://sysdesign.simuveda.in/",
+        "purpose": "Simulate traffic, scaling, and failures in system-design labs; build and test your own architectures",
+        "category": "Learning"
     }
 ]

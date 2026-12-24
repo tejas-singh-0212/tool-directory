@@ -3,7 +3,7 @@
 ## What this is
 
 A static, cyberpunk-styled, searchable directory of AI tools, developer resources,
-design apps, learning platforms, and useful web tools. **431 tools** across
+design apps, learning platforms, and useful web tools. **440 tools** across
 **26 categories**, maintained as a personal curated collection by
 [tejas-singh-0212](https://github.com/tejas-singh-0212).
 
@@ -19,7 +19,7 @@ tool-directory/
 ├── index.html                          # Single-page UI shell (111 lines)
 ├── style.css                           # All styling — cyberpunk theme, dark/light modes
 ├── script.js                           # All app logic — fetch, filter, render (~400 lines)
-├── tools.json                          # THE data file — 431 tool records (~2,600 lines)
+├── tools.json                          # THE data file — 440 tool records (~2,600 lines)
 ├── CNAME                               # GitHub Pages custom domain
 ├── README.md                           # User-facing docs (setup, validation, categories)
 ├── scripts/
@@ -53,10 +53,10 @@ Rules enforced by the validator (`scripts/validate-tools-json.py`):
   Hardware & Simulation, Marketplaces, Other.
 
 Current category distribution (largest first): Developer Tools 71, Design 45,
-Learning 36, AI Coding 24, Utilities 24, Video 20, Web Builder 20,
+Learning 43, AI Coding 24, Utilities 24, Video 20, Web Builder 20,
 AI Writing 19, Coding Practice 19, Jobs & Career 18, Image Editing 14,
 Image Generation 14, Research 14, AI Chat 11, 3D & CAD 10, Automation 10,
-Productivity 10, Games 9, AI Agents 8, Audio & Music 8, Cybersecurity 8,
+Games 10, Productivity 10, Cybersecurity 9, AI Agents 8, Audio & Music 8,
 Presentation 7, Other 5, Travel 4, Marketplaces 2, Hardware & Simulation 1.
 
 ## Frontend behavior
