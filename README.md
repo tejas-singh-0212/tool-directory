@@ -1,6 +1,6 @@
 # Ultimate Tool Directory
 
-431 tools across 26 categories. Static site, no build step, no backend, no frameworks.
+440 tools across 26 categories. Static site, no build step, no backend, no frameworks.
 
 ## Tool Record
 
