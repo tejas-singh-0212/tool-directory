@@ -34,7 +34,7 @@ python3 scripts/check-links.py --strict  # exit non-zero on broken links
 
 ## Deployment
 
-Push to `main` — GitHub Pages auto-deploys at `tejastools.qd.je`. CI validates every push/PR touching `tools.json`.
+Push to `main` — GitHub Pages auto-deploys at `toollkit.qd.je`. CI validates every push/PR touching `tools.json`.
 
 ## Disclaimer
 
