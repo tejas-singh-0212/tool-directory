@@ -2638,5 +2638,11 @@
         "url": "https://sysdesign.simuveda.in/",
         "purpose": "Simulate traffic, scaling, and failures in system-design labs; build and test your own architectures",
         "category": "Learning"
+    },
+    {
+        "name": "Orkas VideoStudio",
+        "url": "https://github.com/Orkas-AI/Orkas-VideoStudio",
+        "purpose": "Local open-source CLI and MCP server for trimming footage, adding subtitles, and checking video exports",
+        "category": "Video"
     }
 ]
