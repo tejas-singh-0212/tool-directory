@@ -2638,5 +2638,17 @@
         "url": "https://sysdesign.simuveda.in/",
         "purpose": "Simulate traffic, scaling, and failures in system-design labs; build and test your own architectures",
         "category": "Learning"
+    },
+    {
+        "name": "Screentell",
+        "url": "https://screentell.com/",
+        "purpose": "Browser-based screen recorder and video editor with focus zoom, 3D camera transforms and vector annotations",
+        "category": "Video"
+    },
+    {
+        "name": "ResizeImage.dev",
+        "url": "https://resizeimage.dev/",
+        "purpose": "Resize, compress and convert images in the browser with no upload and no sign-up",
+        "category": "Image Editing"
     }
 ]
