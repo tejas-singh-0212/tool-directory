@@ -2650,5 +2650,11 @@
         "url": "https://resizeimage.dev/",
         "purpose": "Resize, compress and convert images in the browser with no upload and no sign-up",
         "category": "Image Editing"
+    },
+    {
+        "name": "Orkas VideoStudio",
+        "url": "https://github.com/Orkas-AI/Orkas-VideoStudio",
+        "purpose": "Local open-source CLI and MCP server for trimming footage, adding subtitles, and checking video exports",
+        "category": "Video"
     }
 ]
