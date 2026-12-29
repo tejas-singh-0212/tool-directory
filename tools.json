@@ -2656,5 +2656,11 @@
         "url": "https://github.com/Orkas-AI/Orkas-VideoStudio",
         "purpose": "Local open-source CLI and MCP server for trimming footage, adding subtitles, and checking video exports",
         "category": "Video"
+    },
+    {
+        "name": "Improvado AI Agent",
+        "url": "https://improvado.io/products/ai-agent",
+        "purpose": "Compare campaign spend and results across connected ad channels and create charts and reports",
+        "category": "AI Agents"
     }
 ]
