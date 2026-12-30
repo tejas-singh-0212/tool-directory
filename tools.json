@@ -2668,5 +2668,11 @@
         "url": "https://www.ddscore.ai/",
         "purpose": "Cross-check company documents and public sources for first-pass due diligence on private companies",
         "category": "Research"
+    },
+    {
+        "name": "Improvado AI Agent",
+        "url": "https://improvado.io/products/ai-agent",
+        "purpose": "Compare campaign spend and results across connected ad channels and create charts and reports",
+        "category": "AI Agents"
     }
 ]
