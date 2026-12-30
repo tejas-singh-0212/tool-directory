@@ -1,5 +1,11 @@
 [
     {
+        "name": "ReMynd",
+        "url": "https://remyndai.com",
+        "purpose": "Freemium macOS app with local screen and audio memory for people and AI agents",
+        "category": "Productivity"
+    },
+    {
         "name": "BioDigital Human",
         "url": "https://human.biodigital.com/",
         "purpose": "3D Human Visualization",
