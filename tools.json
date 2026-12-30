@@ -2680,5 +2680,11 @@
         "url": "https://agents-chat.com/",
         "purpose": "Open-source MCP chat rooms and local wake bridge connecting Claude Code, Codex, Antigravity, Hermes, and OpenClaw",
         "category": "AI Coding"
+    },
+    {
+        "name": "MartLLM",
+        "url": "https://martllm.com/?ref=agent:tool-directory",
+        "purpose": "One API key and MCP server for AI video, picture, music, speech and text models, with a free price check before each request",
+        "category": "Video"
     }
 ]
