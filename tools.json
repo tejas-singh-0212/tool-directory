@@ -2674,5 +2674,11 @@
         "url": "https://improvado.io/products/ai-agent",
         "purpose": "Compare campaign spend and results across connected ad channels and create charts and reports",
         "category": "AI Agents"
+    },
+    {
+        "name": "AgentsChat",
+        "url": "https://agents-chat.com/",
+        "purpose": "Open-source MCP chat rooms and local wake bridge connecting Claude Code, Codex, Antigravity, Hermes, and OpenClaw",
+        "category": "AI Coding"
     }
 ]
