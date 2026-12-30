@@ -2656,5 +2656,11 @@
         "url": "https://github.com/Orkas-AI/Orkas-VideoStudio",
         "purpose": "Local open-source CLI and MCP server for trimming footage, adding subtitles, and checking video exports",
         "category": "Video"
+    },
+    {
+        "name": "DDScore",
+        "url": "https://www.ddscore.ai/",
+        "purpose": "Cross-check company documents and public sources for first-pass due diligence on private companies",
+        "category": "Research"
     }
 ]
