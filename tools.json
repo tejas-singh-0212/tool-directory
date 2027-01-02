@@ -2680,5 +2680,11 @@
         "url": "https://agents-chat.com/",
         "purpose": "Open-source MCP chat rooms and local wake bridge connecting Claude Code, Codex, Antigravity, Hermes, and OpenClaw",
         "category": "AI Coding"
+    },
+    {
+        "name": "GenPlenty",
+        "url": "https://genplenty.com/",
+        "purpose": "Generate a short video from a product photo and a camera motion prompt, with a credit estimate before rendering",
+        "category": "Video"
     }
 ]
